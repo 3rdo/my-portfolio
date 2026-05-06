@@ -1,9 +1,10 @@
 function Home() {
   return (
-    <main>
-      <section className="hero">
-        <h1>Hi, I'm Camilo Ocampo</h1>
-        <p>Aspiring web developer & creative thinker</p>
+    <main className="home-page">
+
+      <section id="intro" className="section intro-section">
+        <h1>Camilo Ocampo</h1>
+        <p>Aspiring web developer and creative thinker</p>
       </section>
 
       <section id="about" className="section">
